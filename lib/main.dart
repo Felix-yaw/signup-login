@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:sales/screens/login.dart';
 import 'package:sales/screens/onboarding.dart';
+import 'package:sales/screens/signup.dart';
 
 void main() {
   runApp(const MyApp());
@@ -15,7 +17,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
       ),
-      home: const Onboarding(),
+      home: const SignUp(),
       
 
     );
